@@ -10,6 +10,8 @@ Ionic,WebStorm,Karma,Jasmine,Brackets,Angular JS, HTML, CSS
 
 ## Wireframes:
 
+![](https://github.com/SreeyaReddy/ASE-Tutorials/blob/master/Lab%20Assignment%207/Documentation/MobileWireframe.PNG)
+
 ## Description:
 
 This Application is a combination of three pages namely 1.login Page 2.Registration Page 3.Mash Up Page
